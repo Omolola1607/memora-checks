@@ -30,6 +30,7 @@ You can also record questions without an expected source. The comparison then li
 - [Reranker](guides/reranker-change.md)
 - [Runtime, machine or quantization](guides/runtime-change.md)
 - [LangChain retriever](guides/langchain-retriever.md)
+- [LlamaIndex retriever](guides/llamaindex-retriever.md)
 
 ## Continuous integration
 
@@ -51,7 +52,7 @@ The HTML report is a single file with question text and source IDs. Review it be
 | Tool | Page |
 | --- | --- |
 | LangChain | [Compare two retrievers](guides/langchain-retriever.md) · [Record a chain](../python/README.md#langchain) · [`langchain-memora-checks`](../integrations/langchain/README.md) |
-| LlamaIndex | [Check a reindex](../examples/stale-rag/README.md) |
+| LlamaIndex | [Test a retriever](guides/llamaindex-retriever.md) · [Check a reindex](../examples/stale-rag/README.md) |
 | Ragas | [Compare two exports](../examples/ragas/README.md) |
 | Promptfoo, DeepEval | [Reuse your evaluations](../examples/README.md#promptfoo-and-deepeval-reuse-your-existing-evaluations) |
 | Qdrant, Chroma | [Adapters](../examples/adapters/README.md) |
