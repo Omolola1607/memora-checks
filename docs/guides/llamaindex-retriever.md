@@ -4,7 +4,7 @@ You changed the embedding model or rebuilt your LlamaIndex index. This guide rec
 
 ## Install
 
-The example below was checked against `llama-index-core` 0.14.26 and `memora-checks` 0.1.14:
+The example pins `llama-index-core` to 0.14.26 and `memora-checks` to 0.1.14:
 
 ```sh
 python -m pip install llama-index-core==0.14.26 memora-checks==0.1.14 pytest
