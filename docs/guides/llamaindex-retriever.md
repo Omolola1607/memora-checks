@@ -160,7 +160,7 @@ python example.py
 memora-checks before.jsonl after.jsonl --k 1
 ```
 
-The comparison prints:
+Expected output:
 
 ```text
 recall@1: 1.0 before, 0.5 after (2 questions)
