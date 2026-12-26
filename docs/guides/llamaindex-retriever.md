@@ -89,7 +89,7 @@ class ToyEmbeddings(BaseEmbedding):
         vector = [0.0] * 4096
         words = [
             word
-            for word in re.findall(r"\\w+", text.lower())
+            for word in re.findall(r"\w+", text.lower())
             if word not in STOP_WORDS
         ]
 
